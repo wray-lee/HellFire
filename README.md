@@ -12,13 +12,12 @@
 
 ## Releases
 
-We provide x86_64 builds for both GNU/Linux.
+This is a fork. The original [CYFARE/HellFire](https://github.com/CYFARE/HellFire) is archived (last build v160.0a1), so wray-lee maintains it from here and tracks Firefox stable.
 
-- **x86_64 GNU/Linux**: [Releases](https://github.com/CYFARE/HellFire/releases/)
+- **x86_64 Windows**: [Releases](https://github.com/wray-lee/HellFire/releases/) of this repository. Tags look like `161.0.1-stable`. The Windows mozconfig, taskfile and release script come from [shanoor/HellFire-Windows](https://github.com/shanoor/HellFire-Windows).
+- **x86_64 GNU/Linux**: [upstream releases](https://github.com/CYFARE/HellFire/releases/) up to v160.0a1. This fork does not build Linux yet.
 
-Note: Windows builds failing consistently. Microsoft Windows has been the single most bugged and worst system for developers and it's users. Due to consistent issues exclusive to Windows, Microsoft Windows is removed from support completely, with immediate effect.
-
-As Linus Torvalds said to NVIDIA once, I say to Microsoft - **--- YOU MICROSOFT**
+To build Windows yourself, install MozillaBuild, rustup, sccache and [Task](https://taskfile.dev), then run `task setup bootstrap build package`.
 
 ## Benchmarks
 
