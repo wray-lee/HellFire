@@ -1,3 +1,4 @@
 release/*
 !release/.gitkeep
 tmp/
+*.txt
