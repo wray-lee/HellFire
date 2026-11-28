@@ -7,7 +7,6 @@ ac_add_options --enable-linker=lld
 ac_add_options --enable-lto=full,cross
 ac_add_options MOZ_PGO=1
 
-ac_add_options --as-milestone=release
 ac_add_options --enable-release
 ac_add_options --enable-optimize=-O3
 ac_add_options --disable-debug
