@@ -2,6 +2,7 @@
 
 # Build Configs
 ac_add_options --enable-application=browser
+ac_add_options --enable-bootstrap
 ac_add_options --disable-artifact-builds
 
 # Package Configs
@@ -45,8 +46,8 @@ ac_add_options --enable-hardening
 ac_add_options --enable-sandbox
 ac_add_options --enable-replace-malloc
 
-mk_add_options MOZ_PARALLEL_COMPILE=32
-mk_add_options MOZ_PARALLEL_BUILD=32
+mk_add_options MOZ_PARALLEL_COMPILE=$(nproc)
+mk_add_options MOZ_PARALLEL_BUILD=$(nproc)
 mk_add_options MOZ_CRASHREPORTER=0
 mk_add_options MOZ_DATA_REPORTING=0
 mk_add_options MOZ_SERVICES_HEALTHREPORT=0
@@ -69,5 +70,5 @@ export CXXFLAGS="$CFLAGS"
 
 export VERBOSE=1
 # mk_add_options AUTOCLOBBER=1
-mk_add_options MOZ_MAKE_FLAGS="-j32"
+mk_add_options MOZ_MAKE_FLAGS="-j$(nproc)"
 mk_add_options MOZ_OBJDIR=@TOPSRCDIR@/objdir-opt

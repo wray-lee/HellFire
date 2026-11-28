@@ -27,6 +27,7 @@ task setup; task bootstrap; task build; task package; task release
 - Linux mozconfig must not carry `--as-milestone=release`: it only works on nightly.
 - PGO training hard-codes ports 8888 and 8000 (`build/pgo/profileserver.py`, `build/pgo/index.html`). If something already listens on 8000 (WSL mirrored networking shares host ports), training dies with `Address already in use`; move the SP3 port in both files.
 - If a PGO build is interrupted after a Rust toolchain change, delete everything in `objdir-opt` except `instrumented/`, or the final link fails with `ProfileSummary: IDs have conflicting values`.
+- Both mozconfigs use `-j$(nproc)`. Measured on a 20-thread, 15.7GB Windows box, `-j10` already drove available RAM to ~0 (commit peaked at 34.6GB of a 37.8GB limit), so `nproc` threads there will page heavily. Budget about 1.5GB of RAM per job and lower `-j` by editing a copy of the mozconfig, not the repo's.
 - Windows mozconfig needs `--enable-bootstrap` so configure fetches NSIS (`makensisu`). Do not rely on a hand-set `MAKENSISU` path.
 
 ## Rules
