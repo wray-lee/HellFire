@@ -510,7 +510,7 @@ class HellFireInstallerTk:
 
         self.hero_image_url = "https://github.com/CYFARE.png?size=256"
         self.social_links = {
-            "GitHub":  "https://github.com/CYFARE/HellFire",
+            "GitHub":  "https://github.com/wray-lee/HellFire",
             "Twitter": "https://x.com/cyfarelabs",
             "Website": "https://cyfare.net/",
         }
@@ -1313,7 +1313,7 @@ class HellFireInstallerTk:
     # ----- network -----------------------------------------------------------
 
     def _latest_release_asset(self):
-        api = "https://api.github.com/repos/CYFARE/HellFire/releases/latest"
+        api = "https://api.github.com/repos/wray-lee/HellFire/releases/latest"
         try:
             r = requests.get(api, timeout=12)
             r.raise_for_status()

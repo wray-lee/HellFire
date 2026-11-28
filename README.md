@@ -15,7 +15,7 @@
 This is a fork. The original [CYFARE/HellFire](https://github.com/CYFARE/HellFire) is archived (last build v160.0a1), so wray-lee maintains it from here and tracks Firefox stable.
 
 - **x86_64 Windows**: [Releases](https://github.com/wray-lee/HellFire/releases/) of this repository. Tags look like `161.0.1-stable`. The Windows mozconfig, taskfile and release script come from [shanoor/HellFire-Windows](https://github.com/shanoor/HellFire-Windows).
-- **x86_64 GNU/Linux**: [upstream releases](https://github.com/CYFARE/HellFire/releases/) up to v160.0a1. This fork does not build Linux yet.
+- **x86_64 GNU/Linux**: the same [Releases](https://github.com/wray-lee/HellFire/releases/) page, `hellfire-<version>.en-US.linux-x86_64.tar.xz`. Older builds up to v160.0a1 are on the [archived upstream](https://github.com/CYFARE/HellFire/releases/).
 
 To build Windows yourself, install MozillaBuild, rustup, sccache and [Task](https://taskfile.dev), then run `task setup bootstrap build package`.
 
